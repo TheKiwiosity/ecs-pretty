@@ -50,7 +50,7 @@ export function passesLevelFilter(
  * Extract `log.level` from a parsed JSON object, handling both
  * flat dot-notation and nested forms.
  */
-function extractLogLevel(parsed: Record<string, unknown>): string | undefined {
+export function extractLogLevel(parsed: Record<string, unknown>): string | undefined {
   // Check flat key first
   if (typeof parsed["log.level"] === "string") {
     return parsed["log.level"];

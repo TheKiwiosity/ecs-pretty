@@ -1,6 +1,6 @@
 # ecs-pretty
 
-A zero-dependency CLI tool that transforms ECS-format JSON logs into colorized, human-readable output.
+A CLI tool that transforms ECS-format JSON logs into colorized, human-readable output.
 
 ```
 node my-app.js | ecs-pretty
@@ -46,6 +46,34 @@ Requires Node.js >= 18.3.
 -h, --help             Show help
 -v, --version          Show version
 ```
+
+## Pino Transport
+
+Use `ecs-pretty` directly as a [pino transport](https://getpino.io/#/docs/transports) — no child process needed:
+
+```ts
+import pino from "pino";
+
+const logger = pino(
+  pino.transport({
+    target: "ecs-pretty/transport",
+    options: { separator: "line" },
+  })
+);
+
+logger.info({ "service.name": "my-app" }, "hello from transport");
+```
+
+### Transport Options
+
+| Option | Type | Default | Description |
+| --- | --- | --- | --- |
+| `colorize` | `boolean` | auto (TTY) | `true` = force color, `false` = no color |
+| `separator` | `string` | `"heavy"` | `heavy`, `line`, `double`, `blank`, `none` |
+| `timestampFormat` | `string` | `"time"` | `time`, `short`, `iso`, `relative` |
+| `includeFields` | `string[]` | `[]` | Fields to always show |
+| `excludeFields` | `string[]` | `[]` | Fields to hide |
+| `levelFilter` | `string` | `"trace"` | Minimum log level to display |
 
 ## Features
 
