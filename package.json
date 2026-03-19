@@ -1,0 +1,29 @@
+{
+  "name": "ecs-pretty",
+  "version": "1.0.0",
+  "description": "Pretty-print ECS-format NDJSON logs",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "ecs-pretty": "./dist/bin/ecs-pretty.js"
+  },
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/test/**/*.test.js"
+  },
+  "files": [
+    "dist/bin",
+    "dist/src"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5"
+  }
+}

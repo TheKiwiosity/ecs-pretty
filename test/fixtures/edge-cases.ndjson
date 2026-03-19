@@ -1,0 +1,10 @@
+This is a plain text line that is not JSON
+
+{"log.level":"info","@timestamp":"2026-03-19T10:22:01.003Z","http.request.method":"GET"}
+{"message":"No level here","@timestamp":"2026-03-19T10:22:01.003Z","url.path":"/api/test"}
+{"message":"No timestamp here","log.level":"warn","service.name":"edge-svc"}
+{"@timestamp":"2026-03-19T10:22:05.000Z","log.level":"error","message":"Something broke","error.stack_trace":"Error: Something broke\n    at Object.<anonymous> (src/index.js:10:9)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1013:15)"}
+{"@timestamp":"2026-03-19T10:22:06.000Z","log.level":"debug","message":"Deep nesting test","a":{"b":{"c":{"d":"deep-value"}}}}
+{"@timestamp":"2026-03-19T10:22:07.000Z","log.level":"info","message":"Array values","tags":["web","api","production"],"codes":[1,2,3,4,5]}
+{"@timestamp":"2026-03-19T10:22:08.000Z","log.level":"info","message":"This message has a very long value attached to it in a field","long.field":"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."}
+{}
