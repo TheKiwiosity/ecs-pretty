@@ -1,7 +1,7 @@
 {
   "name": "ecs-pretty",
-  "version": "1.1.0",
-  "description": "Zero-dependency CLI tool that transforms ECS-format NDJSON logs into colorized, human-readable output",
+  "version": "1.2.0",
+  "description": "CLI tool and pino transport that transforms ECS-format NDJSON logs into colorized, human-readable output",
   "type": "module",
   "main": "dist/src/index.js",
   "bin": {
@@ -36,8 +36,8 @@
   "license": "ISC",
   "packageManager": "pnpm@10.32.1",
   "devDependencies": {
-    "@types/node": "^25.5.0",
-    "typescript": "^5"
+    "@types/node": "^26.4.0",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "pino-abstract-transport": "^3.0.0"
